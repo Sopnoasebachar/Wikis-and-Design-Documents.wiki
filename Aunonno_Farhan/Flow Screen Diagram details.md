@@ -14,6 +14,8 @@ Basic Screens:
 * Admin Dashboard
 * Notification Center
 
+[[Aunonno Farhan\Flow Screen Diagram.jpg]]
+
 Navigation Flow:
 
 Student:
