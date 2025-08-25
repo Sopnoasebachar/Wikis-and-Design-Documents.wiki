@@ -1,10 +1,10 @@
 # Team and Project Overview
 
 ## Team Members
-- Md. Mahmudul Hasan
-- Abu Said Mohammad Readwanul
-- Md Shahinul Alam Murad
-- Aunonno Farhan
+- Abu Said Mohammad Readwanul(390)
+- Md. Mahmudul Hasan(392)
+- Md Shahinul Alam Murad(406)
+- Aunonno Farhan(403)
 
 ## Project Title
 **University Club Management System**
