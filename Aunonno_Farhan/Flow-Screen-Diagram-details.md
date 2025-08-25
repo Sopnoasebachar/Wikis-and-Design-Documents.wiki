@@ -14,7 +14,7 @@ Basic Screens:
 * Admin Dashboard
 * Notification Center
 
-[[Aunonno_Farhan/Flow_Screen_Diagram.jpg]]
+[[Flow_Screen_Diagram.jpg]]
 
 Navigation Flow:
 
