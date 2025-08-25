@@ -1,4 +1,4 @@
-# University Club Management System Wiki
+# University Club Management System 
 
 Welcome to the **University Club Management System** documentation.
 
